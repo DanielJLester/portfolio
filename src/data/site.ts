@@ -3,9 +3,10 @@ export const site = {
   role: 'Senior Product Manager',
   headline: "Product Manager. Systems Thinker. Builder.",
   bio: [
-    "I'm Daniel Lester. A Product Manager with 5+ years driving products from PRD to launch, and a decade of engineering depth in construction, hardware R&D, and manufacturing — pulled into software by a long-running pursuit of innovation in industries that resist it.",
-    "I shipped my first PRDs at Veev's modular home, where physical products met software, before moving fully into software at Lennar",
-    "Drawn to enterprise platforms, customer-validated UX, and AI features that earn their place in real workflows.",
+    "I'm Daniel Lester. A Product Manager with 5+ years driving products from PRD to launch, and a decade of engineering depth in construction, hardware R&D, and manufacturing.", 
+    "Pulled into software by a long-running pursuit of innovation in industries that resist it.",
+    "I shipped my first PRDs at Veev, the manufacturered home startup, where physical products met software, before moving fully into software at Lennar",
+    "Drawn to enterprise level platforms, customer-validated UX, and AI features that earn their place in real workflows.",
     
   ],
   email: 'djlests@gmail.com',
