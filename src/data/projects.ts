@@ -108,13 +108,13 @@ Further details on the GitHub overview: https://github.com/DanielJLester/RiffBoa
     blurb: 'Design and integration of an all-in-one AC system into Veev prefab walls.',
     description: `Research and development to production.
 
-"The Problem: 
+The Problem: Traditional decentralized Air conditioning units were expensive, with large costs for onsite pipe and cabling installations. The polar opposite of the Veev vision, of a simpler wall based installation.
 
-"I ran Competitor Research, through attending conferences, Online and Onsite company product demos",
-"I wrote the PRD, including scope, KPIs, success criteria, initial budget and wireframe designs. I ran data collection and research to run calculations for the technical criteria.
-"I physcially built and tested a physical prototype"
-"Engineering and (Industrial) Design team developed and iterated through the solution. Running Design reviews"
-"Integration with 3rd party control interface for Veev's proprietary smart home system (with screens and iOS app)",
+I ran Competitor Research, through attending conferences, Online and Onsite company product demos. I wrote the PRD, including scope, KPIs, success criteria, initial budget and wireframe designs. I ran data collection and research to run calculations for the technical criteria.
+
+I physcially built and tested a physical prototype, then Engineering and (Industrial) Design team developed and iterated through the solution. Running Design reviews.
+
+Integration with 3rd party control interface for Veev's proprietary smart home system (with screens and iOS app)`,
 
     year: null,
     role: "Product,R&D Manager",
