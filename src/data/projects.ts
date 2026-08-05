@@ -108,9 +108,16 @@ Further details on the GitHub overview: https://github.com/DanielJLester/RiffBoa
     blurb: 'Design and integration of an all-in-one AC system into Veev prefab walls.',
     description: `Research and development to production.
 
-Wrote the PRD for mechanical engineers and industrial designers to develop from.`,
+"The Problem: 
+
+"I ran Competitor Research, through attending conferences, Online and Onsite company product demos",
+"I wrote the PRD, including scope, KPIs, success criteria, initial budget and wireframe designs. I ran data collection and research to run calculations for the technical criteria.
+"I physcially built and tested a physical prototype"
+"Engineering and (Industrial) Design team developed and iterated through the solution. Running Design reviews"
+"Integration with 3rd party control interface for Veev's proprietary smart home system (with screens and iOS app)",
+
     year: null,
-    role: null,
+    role: "Product,R&D Manager",
     tools: null,
     timeline: null,
     buildingClass: null,
