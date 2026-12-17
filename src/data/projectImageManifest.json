@@ -6,7 +6,19 @@
   "tpp-platform": { "image": "Trade Partner Portal Dashboard.png" },
   "color-forecasting": { "image": "Color Forecast.png" },
   "wembley": { "image": "wembley-4.jpg" },
-  "al-rayyan-stadium": { "image": "alrayyanstadiumjpg.jpg" },
+  "al-rayyan-stadium": {
+    "image": "alrayyanstadiumjpg.jpg",
+    "gallery": ["al rayyan.jpeg", "142979907432930_PatternDesign_Al-Rayyan_01.avif"]
+  },
   "mandarin-oriental-tel-aviv": { "image": "Mandarin Oriental hotel.jpg" },
-  "peninsula-london": { "image": "Peninsula hotel.webp" }
+  "peninsula-london": { "image": "Peninsula hotel.webp" },
+  "crossrail": { "image": "Crossrail-Stepney-Green-Construction-Site-770X427_13_11zon.webp" },
+  "broadcom-tau-labs": { "image": "TAU labs.jpg" },
+  "kokhav-hayarden-power-station": { "image": "kochav hayarden.jpg" },
+  "microsoft-israel-hq": { "image": "microsoft office.jpeg" },
+  "panelised-bathroom-system": { "image": "veev bathroom.jpg" },
+  "plug-and-play-electrical": {
+    "image": "Veev electric 2.jpg",
+    "gallery": ["Veev electric 1.jpg", "Veev electric 2.jpg"]
+  }
 }
