@@ -26,4 +26,5 @@ export interface Role {
   name: string
   org: string
   order: number
+  website: string | null
 }

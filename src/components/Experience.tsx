@@ -1,3 +1,4 @@
+import { ExternalLink } from 'lucide-react'
 import { roles } from '../data/roles'
 
 export default function Experience() {
@@ -16,7 +17,19 @@ export default function Experience() {
               <span className="text-sm text-neutral-500">{role.period}</span>
               <div>
                 <p className="font-medium text-white">{role.name}</p>
-                <p className="text-sm text-neutral-400">{role.org}</p>
+                {role.website ? (
+                  <a
+                    href={role.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-sm text-neutral-400 hover:text-accent-light"
+                  >
+                    {role.org}
+                    <ExternalLink size={12} />
+                  </a>
+                ) : (
+                  <p className="text-sm text-neutral-400">{role.org}</p>
+                )}
               </div>
             </li>
           ))}
