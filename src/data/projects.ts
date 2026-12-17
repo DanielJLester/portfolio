@@ -258,12 +258,12 @@ Company: Ramboll`,
     buildingClass: 'Hospitality',
   },
   {
-    slug: '33-grosvenor-square',
-    title: '33 Grosvenor Square',
+    slug: '33-grosvenor-street',
+    title: '33 Grosvenor Street',
     categorySlug: 'construction',
     tag: 'Construction, Commercial, Heritage',
     blurb: 'Mechanical design and delivery for a heritage office building in Mayfair, London.',
-    description: `Detailed design and tender through to construction supervision for 33 Grosvenor Square, with detailed architectural and structural coordination throughout.
+    description: `Detailed design and tender through to construction supervision for 33 Grosvenor Street, with detailed architectural and structural coordination throughout.
 
 The key challenge was integrating new building services into a heritage building without any touch to the original wooden panelling and furniture.
 
