@@ -6,6 +6,6 @@ export const roles: Role[] = [
   { name: 'Head of BIM', period: '2019-2020', org: 'Veev', order: 3 },
   { name: 'Engineer & Head of BIM', period: '2017-2019', org: 'HRVAC', order: 4 },
   { name: 'Project Team Lead', period: '2016-2017', org: 'HPF', order: 5 },
-  { name: 'Senior Mechanical Engineer', period: '2013-2015', org: 'Ramboll UK', order: 6 },
-  { name: 'Mechanical Engineer', period: '2011-2013', org: 'Hoare Lea UK', order: 7 },
+  { name: 'Senior Mechanical Engineer', period: '2014-2016', org: 'Ramboll UK', order: 6 },
+  { name: 'Mechanical Engineer', period: '2011-2014', org: 'Hoare Lea UK', order: 7 },
 ]
