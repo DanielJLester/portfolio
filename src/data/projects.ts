@@ -127,10 +127,48 @@ Integration with 3rd party control interface for Veev's proprietary smart home s
     title: 'BIM Ecosystem',
     categorySlug: 'platform-rd',
     tag: 'BIM',
-    blurb: null,
-    description: null,
+    blurb: 'Building Veev\'s BIM standards, automation and calculation tools from scratch.',
+    description: `Built Autodesk-based BIM at Veev from scratch: libraries, family management, and templates for the MEP team to design against.
+
+Led the digital transformation at HPF, HRVAC, and Veev in turn, including training and best-practice rollout, and rolled out Autodesk's cloud construction platform for designers and site teams.
+
+Wrote Dynamo-based low-code automation tools, including electrical auto-routing projected to remove hundreds of manual design hours, plus an internal HVAC calculation app to standardise sizing across the team.`,
     year: null,
-    role: null,
+    role: 'BIM Manager',
+    tools: 'Revit, Dynamo, Autodesk Construction Cloud',
+    timeline: null,
+    buildingClass: null,
+  },
+  {
+    slug: 'panelised-bathroom-system',
+    title: 'Panelised Bathroom System',
+    categorySlug: 'platform-rd',
+    tag: 'Plumbing, DfMA',
+    blurb: 'Simplifying drainage across prefabricated bathroom wall panels.',
+    description: `The challenge was routing drainage inside walls and across vertical panel joints and structure, in a system built from prefabricated panels rather than a continuous on-site build.
+
+I brought air admittance valves (AAVs) over from UK practice in place of conventional venting, and specified PVC instead of cast iron piping, keeping the design UPC compliant throughout.
+
+The result was a lighter, simpler, and cheaper bathroom panel system, ready for factory assembly.`,
+    year: null,
+    role: 'Senior Manager, R&D Building Systems',
+    tools: null,
+    timeline: null,
+    buildingClass: null,
+  },
+  {
+    slug: 'plug-and-play-electrical',
+    title: 'Plug-and-Play Electrical',
+    categorySlug: 'platform-rd',
+    tag: 'Electrical, DfMA',
+    blurb: 'Pre-wired wall assemblies to cut skilled electrical labor on site and in the factory.',
+    description: `Skilled electricians were scarce and costly on both the factory floor and the job site, and every additional hour of skilled labor slowed the build.
+
+I standardised and pre-wired wall assemblies to NFPA 70 (California), so factory and site teams could connect rather than wire from scratch.
+
+The result was rapid electrical install with less skilled site labor required.`,
+    year: null,
+    role: 'Senior Manager, R&D Building Systems',
     tools: null,
     timeline: null,
     buildingClass: null,
@@ -175,10 +213,14 @@ Project: Wembley E01/E02 (also known as the Madison building) is a massive mixed
     blurb: 'FIFA World Cup Qatar 2022 stadium and surrounding sports precinct.',
     description: `Al Rayyan Stadium (also known as Ahmad Bin Ali Stadium) is a 40,000-seat stadium built for the FIFA World Cup Qatar 2022, part of a wider sports precinct including training pitches and indoor arenas.
 
-Role: Project Engineer
+Took the MEP design from a blank canvas at a late architecture and structure design stage through to a full tender package, working within tight plant space, high-end architecture with minimal room for movement, and high solar gains in Qatar's heat. Designed to ASHRAE 62.1 & 90.1, GSAS, and NFPA, using VAV, kitchen ventilation, CRAC units, and district cooling.
+
+Also led the venting design for the stadium's substation and cooling for its communications rooms.
+
+Role: Mechanical Lead
 Company: Ramboll`,
-    year: '2013-2015',
-    role: 'Project Engineer',
+    year: '2014-2016',
+    role: 'Mechanical Lead',
     tools: null,
     timeline: null,
     buildingClass: 'Sports & Leisure',
@@ -209,10 +251,112 @@ Company: HRVAC`,
 
 Role: Project Engineer
 Company: Ramboll`,
-    year: '2013-2015',
+    year: '2014-2016',
     role: 'Project Engineer',
     tools: null,
     timeline: null,
     buildingClass: 'Hospitality',
+  },
+  {
+    slug: '33-grosvenor-square',
+    title: '33 Grosvenor Square',
+    categorySlug: 'construction',
+    tag: 'Construction, Commercial, Heritage',
+    blurb: 'Mechanical design and delivery for a heritage office building in Mayfair, London.',
+    description: `Detailed design and tender through to construction supervision for 33 Grosvenor Square, with detailed architectural and structural coordination throughout.
+
+The key challenge was integrating new building services into a heritage building without any touch to the original wooden panelling and furniture.
+
+Designed to UK Regulations, BS EN, and BREEAM, with ducted fresh air, a heat-recovery heat pump, and fan coil units.
+
+Role: Designer to Lead
+Company: Ramboll`,
+    year: '2014-2016',
+    role: 'Designer to Lead',
+    tools: null,
+    timeline: null,
+    buildingClass: 'Commercial',
+  },
+  {
+    slug: 'microsoft-israel-hq',
+    title: 'Microsoft Israel HQ',
+    categorySlug: 'construction',
+    tag: 'Construction, Commercial',
+    blurb: "HVAC design for Microsoft's Israeli headquarters.",
+    description: `HVAC design for Microsoft's Israeli headquarters, maintaining a clean aesthetic with exposed services across long office spans with large structural downstand beams.
+
+Designed to Israeli standards and Microsoft's own specification, with water-cooled roof chillers, exposed water-cooled fan coils, ducted fresh air, and smoke extract.
+
+Role: HVAC Engineer
+Company: HRVAC`,
+    year: '2017-2019',
+    role: 'HVAC Engineer',
+    tools: null,
+    timeline: null,
+    buildingClass: 'Commercial',
+  },
+  {
+    slug: 'crossrail',
+    title: 'Crossrail',
+    categorySlug: 'construction',
+    tag: 'Construction, Infrastructure',
+    blurb: 'Ventilation, smoke control and air conditioning for underground technical rooms.',
+    description: `Detailed design of ventilation, smoke control, and air conditioning for underground technical rooms on the Crossrail project in London, designed to BS EN 12101-6 pressurisation requirements.
+
+Role: Detailed Design
+Company: Ramboll`,
+    year: '2014-2016',
+    role: 'Detailed Design',
+    tools: null,
+    timeline: null,
+    buildingClass: 'Infrastructure',
+  },
+  {
+    slug: 'kokhav-hayarden-power-station',
+    title: 'Kokhav HaYarden Power Station',
+    categorySlug: 'construction',
+    tag: 'Construction, Infrastructure, Energy',
+    blurb: 'Ventilation and smoke control for tunnels and process technical areas at a power station.',
+    description: `Tender-stage ventilation design for tunnels and process technical areas at Kokhav HaYarden power station, including smoke control, using jet fans and split units.
+
+Role: Tender
+Company: HRVAC`,
+    year: '2017-2019',
+    role: 'Tender',
+    tools: null,
+    timeline: null,
+    buildingClass: 'Infrastructure',
+  },
+  {
+    slug: 'road-tunnels-israel',
+    title: 'Road Tunnels, Israel',
+    categorySlug: 'construction',
+    tag: 'Construction, Infrastructure',
+    blurb: 'Tunnel ventilation, smoke control and air conditioning for road tunnels.',
+    description: `Tender-stage design of tunnel ventilation using jet fans, plus smoke control and air conditioning for internal technical rooms, across road tunnel projects in Israel.
+
+Role: Tender
+Company: HRVAC`,
+    year: '2017-2019',
+    role: 'Tender',
+    tools: null,
+    timeline: null,
+    buildingClass: 'Infrastructure',
+  },
+  {
+    slug: 'broadcom-tau-labs',
+    title: 'Broadcom / TAU Labs',
+    categorySlug: 'construction',
+    tag: 'Construction, Commercial, Laboratories',
+    blurb: 'Lab ventilation and roof plant design for chip R&D spaces at Tel Aviv University.',
+    description: `Concept through tender-stage lab ventilation, roof plant design, and MEP coordination for Broadcom chip R&D spaces, including chemical lab hoods and air-cooled chillers.
+
+Role: Concept > Tender
+Company: HRVAC`,
+    year: '2017-2019',
+    role: 'Concept > Tender',
+    tools: null,
+    timeline: null,
+    buildingClass: 'Commercial',
   },
 ]
